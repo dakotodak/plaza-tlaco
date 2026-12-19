@@ -1,0 +1,30 @@
+{
+  "name": "Plaza Santa Ana Tlacotenco",
+  "short_name": "Plaza Tlaco",
+  "description": "Recorre la plaza de Santa Ana Tlacotenco, platica con sus vecinos y completa 7 misiones. SECTEI.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0c2a20",
+  "theme_color": "#0c2a20",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
